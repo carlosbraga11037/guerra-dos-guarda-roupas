@@ -4,6 +4,8 @@ Jogo de empresas para a disciplina Empreendedorismo em Ciência de Dados e IA (p
 
 **Grupo:** Alexander Haug · Carlos Braga · Pedro Carvalho
 
+![Tela inicial do jogo](figuras/tela-inicial.jpg)
+
 Seis meses para provar quem conquista mais assinantes premium no mercado de closets digitais. A cada rodada, cada equipe define:
 - mensalidade;
 - capacidade de servidor;
